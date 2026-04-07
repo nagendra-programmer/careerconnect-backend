@@ -4,7 +4,7 @@ const {getDb}=require('../config/db');
 
 
 const registerUser=async (req,res)=>{
-    try{
+    try{  
         const db=getDb(); 
         const userDetails=req.body; 
         
@@ -42,7 +42,8 @@ const registerUser=async (req,res)=>{
 
     }
     catch(err){
-        return res.status(500).send({err_msg:'Internal server error'}); 
+        
+        return res.status(500).send({err_msg:err.message}); 
     }
 
 }

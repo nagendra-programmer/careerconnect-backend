@@ -28,7 +28,7 @@ app.use('/apply', applyRoutes);
 const startServer=async ()=>{
     await initDb(); 
     app.listen(process.env.PORT,()=>{
-        console.log('server started'); 
+        console.log(`server running on port ${process.env.PORT}`); 
     })
 }
 startServer(); 
